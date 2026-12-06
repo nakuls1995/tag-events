@@ -14,7 +14,7 @@ export function Footer() {
               height={70}
               style={{ borderRadius: '6px' }}
             />
-            TAG Events & Productions
+            TAG Events & Wedding Planner
           </div>
           <div className="text-sm tracking-wide text-muted-foreground">
             Luxury Weddings &middot; Premium Event Experiences &middot; Elegant

@@ -1,6 +1,6 @@
 const SITE_URL = "https://www.tagevent.ca";
 const SITE_NAME = "TAG Events";
-const LEGAL_NAME = "TAG Events & Productions";
+const LEGAL_NAME = "TAG Events & Wedding Planner";
 const LOGO_URL = `${SITE_URL}/og-image.jpg`;
 const CONTACT_EMAIL = "tagevents2604@gmail.com";
 const CONTACT_PHONE = "+1-416-529-1135";

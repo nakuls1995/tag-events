@@ -79,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       meta: [
         { charSet: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { title: 'TAG Events & Productions' },
+        { title: 'TAG Events & Wedding Planner' },
         {
           name: 'description',
           content:
             'Luxury weddings, premium event experiences, and elegant celebrations.',
         },
         { name: 'author', content: 'TAG Events' },
-        { property: 'og:title', content: 'TAG Events & Productions' },
+        { property: 'og:title', content: 'TAG Events & Wedding Planner' },
         {
           property: 'og:description',
           content:
@@ -95,7 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         { property: 'og:type', content: 'website' },
         { name: 'twitter:card', content: 'summary' },
         { name: 'twitter:site', content: '@TAGEvents' },
-        { name: 'twitter:title', content: 'TAG Events & Productions' },
+        { name: 'twitter:title', content: 'TAG Events & Wedding Planner' },
         {
           name: 'twitter:description',
           content:
@@ -117,18 +117,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           rel: 'icon',
           type: 'image/png',
           sizes: '32x32',
-          href: "/favicon-32x32.png",
+          href: '/favicon-32x32.png',
         },
         {
           rel: 'icon',
           type: 'image/png',
           sizes: '16x16',
-          href: "/favicon-16x16.png",
+          href: '/favicon-16x16.png',
         },
         {
           rel: 'apple-touch-icon',
           sizes: '180x180',
-          href: "/apple-touch-icon.png",
+          href: '/apple-touch-icon.png',
         },
         {
           rel: 'preconnect',
